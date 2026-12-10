@@ -20,7 +20,7 @@ SRC    = ccnubrc.cpp
 HDR    = ccnubrh.hpp
 
 CXX    = c++
-CXXFLAGS = -+ -Wc,xplink
+CXXFLAGS = -v -+ -Wc,xplink
 LDFLAGS  = -Wl,xplink
 
 .PHONY: all clean
